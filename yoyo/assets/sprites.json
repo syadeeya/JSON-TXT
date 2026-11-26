@@ -1,0 +1,8 @@
+{
+  "image": "ghost_sheet.png",
+  "sprites": [
+    { "name": "ghost_idle",  "x": 0,  "y": 0, "width": 32, "height": 32 },
+    { "name": "ghost_float", "x": 32, "y": 0, "width": 32, "height": 32 },
+    { "name": "ghost_scare", "x": 64, "y": 0, "width": 32, "height": 32 }
+  ]
+}

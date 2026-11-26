@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="yoyo.vcxproj" />
+  <Project Path="yoyo.vcxproj" Id="9e1a2893-85c9-459e-8fb0-90c9c3d74161" />
 </Solution>

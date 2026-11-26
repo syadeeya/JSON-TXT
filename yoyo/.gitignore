@@ -7,3 +7,4 @@ Release/
 *.obj
 *.pdb
 *.ilk
+*.ipch

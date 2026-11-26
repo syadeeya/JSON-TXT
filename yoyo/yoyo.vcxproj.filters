@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="yoyo.cpp">
+    <ClCompile Include="source\yoyo.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
