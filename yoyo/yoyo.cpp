@@ -1,20 +1,47 @@
-// yoyo.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
+// Simple demo: read a text file and print it, with debug messages.
+// Each line in illnesses.txt looks like:  Name: symptom, symptom, symptom
 
-#include <iostream>
+#include <iostream>   // for cout (printing)
+#include <fstream>    // for ifstream (reading files)
+#include <string>     // for string
+
+// Debug switch: 1 = show debug messages, 0 = hide them.
+#define DEBUG 1
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    // 1. Open the file.
+    std::ifstream file("assets/illnesses.txt");
+
+    // 2. Check that it opened. If not, tell the user and stop.
+    if (!file.is_open())
+    {
+        std::cout << "Error: could not open assets/illnesses.txt\n";
+        return 1;
+    }
+
+#if DEBUG
+    std::cout << "[DEBUG] File opened successfully.\n";
+#endif
+
+    // 3. Read the file one line at a time.
+    std::string line;
+    int lineNumber = 0;
+
+    while (std::getline(file, line))
+    {
+        ++lineNumber;
+
+#if DEBUG
+        std::cout << "[DEBUG] Read line " << lineNumber
+            << ", length = " << line.size() << "\n";
+#endif
+
+        std::cout << lineNumber << ": " << line << "\n";
+    }
+
+    // 4. Done.
+    std::cout << "Total lines read: " << lineNumber << "\n";
+    file.close();
+    return 0;
 }
-
-// Run program: Ctrl + F5 or Debug > Start Without Debugging menu
-// Debug program: F5 or Debug > Start Debugging menu
-
-// Tips for Getting Started: 
-//   1. Use the Solution Explorer window to add/manage files
-//   2. Use the Team Explorer window to connect to source control
-//   3. Use the Output window to see build output and other messages
-//   4. Use the Error List window to view errors
-//   5. Go to Project > Add New Item to create new code files, or Project > Add Existing Item to add existing code files to the project
-//   6. In the future, to open this project again, go to File > Open > Project and select the .sln file

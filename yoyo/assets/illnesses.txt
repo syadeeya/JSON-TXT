@@ -1,0 +1,3 @@
+Flu: fever, cough, tiredness
+Cold: sneezing, runny nose, sore throat
+Migraine: headache, light sensitivity, nausea
